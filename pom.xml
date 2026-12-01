@@ -21,16 +21,18 @@
 		<developer/>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
+		<connection>scm:git:https://github.com/marcoshssilva/spring-configserver.git</connection>
+		<developerConnection>scm:git:ssh://git@github.com/marcoshssilva/spring-configserver.git</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/marcoshssilva/spring-configserver</url>
 	</scm>
 	<properties>
 		<java.version>25</java.version>
 		<spring-cloud.version>2026.0.0</spring-cloud.version>
 		<jacoco.version>0.8.15</jacoco.version>
 		<jacoco.skip>false</jacoco.skip>
+		<sonar.organization>marcoshssilva</sonar.organization>
+		<sonar.projectKey>marcoshssilva_spring-configserver</sonar.projectKey>
 	</properties>
 	<dependencies>
 		<dependency>
